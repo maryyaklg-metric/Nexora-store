@@ -1,0 +1,30 @@
+{
+  "currency": "₽",
+  "categories": [
+    { "id": "ai",     "title": "AI",         "emoji": "🤖" },
+    { "id": "games",  "title": "Игры",       "emoji": "🎮" },
+    { "id": "apps",   "title": "Программы",   "emoji": "💻" },
+    { "id": "subs",   "title": "Подписки",   "emoji": "▶️" }
+  ],
+  "products": [
+    { "id": "ai_chatgpt",   "cat": "ai",    "title": "ChatGPT Plus",        "desc": "Доступ к GPT-5, быстрые ответы, приоритет.", "price": 1490, "period": "мес", "emoji": "🧠", "badge": "Хит" },
+    { "id": "ai_claude",    "cat": "ai",    "title": "Claude Pro",          "desc": "Claude Opus/Sonnet, большие контексты.",     "price": 1490, "period": "мес", "emoji": "✳️", "badge": "" },
+    { "id": "ai_mj",        "cat": "ai",    "title": "Midjourney",          "desc": "Генерация изображений, план Standard.",      "price": 2190, "period": "мес", "emoji": "🎨", "badge": "" },
+    { "id": "ai_gemini",    "cat": "ai",    "title": "Google Gemini Pro",   "desc": "Gemini Advanced + 2 ТБ хранилища.",          "price": 1290, "period": "мес", "emoji": "♊", "badge": "" },
+
+    { "id": "g_gamepass",   "cat": "games", "title": "Xbox Game Pass Ult.", "desc": "Сотни игр на PC/Xbox + EA Play.",            "price": 990,  "period": "мес", "emoji": "🟢", "badge": "Топ" },
+    { "id": "g_psplus",     "cat": "games", "title": "PS Plus Deluxe",      "desc": "Каталог игр PS5/PS4, облачный гейминг.",     "price": 1290, "period": "мес", "emoji": "🔵", "badge": "" },
+    { "id": "g_steam",      "cat": "games", "title": "Steam — пополнение",  "desc": "Пополнение кошелька Steam, любая сумма.",    "price": 1000, "period": "разово", "emoji": "🕹️", "badge": "" },
+    { "id": "g_key",        "cat": "games", "title": "Игровой ключ",        "desc": "Ключи популярных игр под запрос.",           "price": 1500, "period": "разово", "emoji": "🔑", "badge": "" },
+
+    { "id": "a_windows",    "cat": "apps",  "title": "Windows 11 Pro",      "desc": "Лицензионный ключ активации.",               "price": 1990, "period": "бессрочно", "emoji": "🪟", "badge": "" },
+    { "id": "a_office",     "cat": "apps",  "title": "Microsoft 365",       "desc": "Office + 1 ТБ OneDrive, на год.",            "price": 2490, "period": "год", "emoji": "📊", "badge": "" },
+    { "id": "a_adobe",      "cat": "apps",  "title": "Adobe Creative Cloud","desc": "Photoshop, Illustrator, Premiere и др.",     "price": 2990, "period": "мес", "emoji": "🅰️", "badge": "" },
+    { "id": "a_av",         "cat": "apps",  "title": "Антивирус Premium",   "desc": "Защита на 3 устройства, 1 год.",             "price": 990,  "period": "год", "emoji": "🛡️", "badge": "" },
+
+    { "id": "s_spotify",    "cat": "subs",  "title": "Spotify Premium",     "desc": "Музыка без рекламы, оффлайн.",               "price": 590,  "period": "мес", "emoji": "🎧", "badge": "" },
+    { "id": "s_youtube",    "cat": "subs",  "title": "YouTube Premium",     "desc": "Без рекламы + YouTube Music.",               "price": 690,  "period": "мес", "emoji": "📺", "badge": "" },
+    { "id": "s_netflix",    "cat": "subs",  "title": "Netflix",             "desc": "План Premium, 4K UHD.",                     "price": 1190, "period": "мес", "emoji": "🍿", "badge": "" },
+    { "id": "s_telegram",   "cat": "subs",  "title": "Telegram Premium",    "desc": "Скорость, стикеры, бусты.",                 "price": 490,  "period": "мес", "emoji": "✈️", "badge": "" }
+  ]
+}
